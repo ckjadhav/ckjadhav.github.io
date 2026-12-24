@@ -4,189 +4,262 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chandrakant Jadhav portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a data analyst. Visitors browse Power BI dashboard projects, skills, work history and contact links. Clean white page with blue accents and a drawn dashboard as the hero picture, like a resume website or GitHub Pages portfolio.">
+<meta name="claude:search" content="A premium personal portfolio website for a data analyst. Visitors view a large dashboard showcase, services, a filterable gallery of Power BI and Excel dashboards with a full-screen viewer, an about section, a four-step process and contact links. Minimal white design with elegant serif headings, like a design studio or resume website on GitHub Pages.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mut:light-dark(#5b5f6b,#a3a6b8);--blue:light-dark(#1d2bd8,#7d87ff);--pan:light-dark(#f1f3f8,#171a2a);--line:light-dark(#dfe2ea,#2a2e44);--card:light-dark(#ffffff,#13162a)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0d12);--ink:light-dark(#111216,#ecedf2);--mut:light-dark(#62656f,#9a9daa);--line:light-dark(#e6e7eb,#262833);--soft:light-dark(#f5f5f7,#14161e);--acc:light-dark(#1d2bd8,#8b93ff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
-h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
-a{color:var(--blue)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:400;line-height:1.06;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,56px)}
 img{max-width:100%;display:block}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+a{color:inherit}
+.band{padding:clamp(64px,9vw,130px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.lead{color:var(--mut);max-width:62ch;margin:0 0 28px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--blue);color:#fff;border:2px solid var(--blue)}
-.btn.alt{background:transparent;color:var(--blue)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.kick{font-size:14px;color:var(--mut);margin:0 0 14px}
+.lead{font-size:17px;color:var(--mut);max-width:58ch;margin:18px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:500;font-size:15px;background:transparent;color:var(--ink);cursor:pointer}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
-nav b{font-family:Spectral,serif;font-size:20px;margin-right:auto}
-nav a{color:var(--ink);text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
-nav a:hover{color:var(--blue)}
-@media(max-width:600px){nav .links{display:none}}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px max(5vw,16px);max-width:none}
+header nav{display:flex;gap:26px;font-size:15px}
+header nav a{text-decoration:none;color:var(--mut);min-height:44px;display:inline-flex;align-items:center}
+header nav a:hover{color:var(--ink)}
+.logo{font-family:Spectral,serif;font-size:22px;text-align:center;text-decoration:none;line-height:1.1}
+.logo small{display:block;font-family:Inter,sans-serif;font-size:12px;color:var(--mut)}
+header .btn{justify-self:end;min-height:42px;padding:0 20px}
+@media(max-width:760px){header nav{display:none}header .wrap{grid-template-columns:1fr auto}.logo{text-align:left}}
 </style>
-<nav><div class="wrap"><b>Chandrakant Jadhav</b><span class="links" style="display:flex;gap:20px"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></span></div></nav>
-
-<style>
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(38px,5.2vw,58px);margin:10px 0 18px}
-.hero .role{color:var(--blue);font-weight:600}
-.hero p{font-size:17px;color:var(--mut);max-width:46ch}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
-.facts div{font-size:14px;color:var(--mut)}
-.facts strong{display:block;font-family:Spectral,serif;font-size:34px;color:var(--ink);line-height:1}
-.hero svg{width:100%;height:auto;filter:drop-shadow(0 20px 40px rgba(29,43,216,.16))}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
-</style>
-<header class="band hero"><div class="wrap">
- <div>
-  <span class="role">Data Analyst · Power BI · MIS reporting</span>
-  <h1>I turn messy e-commerce and inventory data into dashboards people use every day</h1>
-  <p>5+ years building Power BI reports, automating MIS with Python and Excel, and tracking sales and stock across Amazon, Flipkart and Meesho. Based in Thane, Mumbai.</p>
-  <div class="cta"><a class="btn" href="#projects">See my 8 dashboards</a><a class="btn alt" href="#contact">Contact me</a></div>
-  <div class="facts">
-   <div><strong>5+</strong>years in analytics</div>
-   <div><strong>10,000+</strong>orders tracked a month</div>
-   <div><strong>40%</strong>faster reporting</div>
-  </div>
- </div>
- <svg viewBox="0 0 560 400" role="img" aria-label="Illustration of a Power BI style sales dashboard">
-  <rect x="0" y="0" width="560" height="400" rx="14" fill="var(--card)" stroke="var(--line)"/>
-  <rect x="0" y="0" width="560" height="44" rx="14" fill="var(--blue)"/><rect x="0" y="30" width="560" height="14" fill="var(--blue)"/>
-  <text x="20" y="28" fill="#fff" font-family="Inter" font-size="15" font-weight="600">Sales overview · all channels</text>
-  <g font-family="Inter">
-   <rect x="20" y="60" width="160" height="70" rx="8" fill="var(--pan)"/><text x="34" y="84" fill="var(--mut)" font-size="12">Revenue</text><text x="34" y="114" fill="var(--ink)" font-size="24" font-weight="600">₹48.2L</text>
-   <rect x="200" y="60" width="160" height="70" rx="8" fill="var(--pan)"/><text x="214" y="84" fill="var(--mut)" font-size="12">Orders</text><text x="214" y="114" fill="var(--ink)" font-size="24" font-weight="600">10,412</text>
-   <rect x="380" y="60" width="160" height="70" rx="8" fill="var(--pan)"/><text x="394" y="84" fill="var(--mut)" font-size="12">Return rate</text><text x="394" y="114" fill="#c1121f" font-size="24" font-weight="600">7.8%</text>
-   <rect x="20" y="146" width="340" height="234" rx="8" fill="var(--pan)"/><text x="34" y="170" fill="var(--mut)" font-size="12">Monthly revenue</text>
-   <polyline points="40,330 85,300 130,312 175,270 220,280 265,236 310,214 345,196" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-   <polygon points="40,330 85,300 130,312 175,270 220,280 265,236 310,214 345,196 345,360 40,360" fill="var(--blue)" opacity=".12"/>
-   <line x1="40" y1="360" x2="345" y2="360" stroke="var(--line)"/>
-   <rect x="380" y="146" width="160" height="234" rx="8" fill="var(--pan)"/><text x="394" y="170" fill="var(--mut)" font-size="12">By channel</text>
-   <text x="394" y="198" fill="var(--ink)" font-size="12">Amazon</text><rect x="394" y="204" width="120" height="12" rx="6" fill="var(--blue)"/>
-   <text x="394" y="240" fill="var(--ink)" font-size="12">Flipkart</text><rect x="394" y="246" width="90" height="12" rx="6" fill="var(--blue)" opacity=".75"/>
-   <text x="394" y="282" fill="var(--ink)" font-size="12">Meesho</text><rect x="394" y="288" width="60" height="12" rx="6" fill="var(--blue)" opacity=".5"/>
-   <text x="394" y="324" fill="var(--ink)" font-size="12">Website</text><rect x="394" y="330" width="30" height="12" rx="6" fill="var(--blue)" opacity=".3"/>
-  </g>
- </svg>
+<header><div class="wrap">
+ <nav><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a></nav>
+ <a class="logo" href="#top">Chandrakant Jadhav<small>Data analyst · Mumbai</small></a>
+ <a class="btn" href="#contact">Hire me</a>
 </div></header>
 
 <style>
-#projects{background:var(--pan)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
-.proj{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
-.shot{aspect-ratio:16/10;background:var(--pan);border-bottom:1px solid var(--line);position:relative;cursor:zoom-in}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
-.proj .w{font-size:14px;color:var(--blue);font-weight:600;margin:0 0 6px}
-.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--mut);font-size:14px;padding:16px}
-.proj .body{padding:20px 22px 24px}
-.proj h3{font-size:24px;margin-bottom:8px}
-.proj p{color:var(--mut);margin:0 0 14px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{font-size:13px;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--blue);font-weight:500}
-.note{font-size:13px;color:var(--mut);margin-top:20px}
-dialog{border:0;padding:0;background:transparent;max-width:min(1200px,94vw)}
-dialog::backdrop{background:rgba(5,6,20,.82)}
-dialog img{border-radius:8px;max-height:88vh;width:auto}
-dialog button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;border-radius:99px;border:0;background:#fff;font-size:20px;cursor:pointer}
+.hero{padding:clamp(56px,8vw,110px) max(5vw,16px) 0;text-align:center}
+.hero h1{font-size:clamp(42px,7vw,92px);max-width:14ch;margin:0 auto}
+.hero h1 em{font-style:italic;color:var(--acc)}
+.hero .lead{margin:24px auto 0;text-align:center}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.stage{max-width:1240px;margin:clamp(48px,6vw,80px) auto 0;position:relative}
+.screen{border-radius:14px 14px 0 0;overflow:hidden;border:1px solid var(--line);border-bottom:0;background:var(--soft);box-shadow:0 40px 90px -30px rgba(17,18,22,.35);aspect-ratio:16/9;position:relative}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity 1.2s ease}
+.screen img.on{opacity:1}
+.bar{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--bg)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dots{display:flex;gap:8px;justify-content:center;padding:18px 0 0}
+.dots button{width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dots button::after{content:"";width:28px;height:3px;border-radius:3px;background:var(--line)}
+.dots button[aria-current=true]::after{background:var(--ink)}
+.cap{font-size:14px;color:var(--mut);text-align:center;margin:4px 0 0}
 </style>
-<section class="band" id="projects"><div class="wrap">
- <h2>Dashboard projects</h2>
- <p class="lead">Dashboards I built for public data challenges by Onyx Data and Maven Analytics. Click any dashboard to see it full size.</p>
- <div class="grid" id="pgrid"></div>
- </div></section>
-<dialog id="zoom"><button id="zclose" aria-label="Close">×</button><img id="zimg" alt=""></dialog>
+<section class="hero" id="top">
+ <p class="kick">Power BI · Excel · MIS reporting</p>
+ <h1>Data, shaped into <em>clear decisions</em></h1>
+ <p class="lead">I build dashboards and automated reports that turn sales, inventory and e-commerce data into answers a manager can act on the same day.</p>
+ <div class="cta"><a class="btn fill" href="#work">View my work</a><a class="btn" href="#contact">Get in touch</a></div>
+ <div class="stage">
+  <div class="bar" style="border-radius:14px 14px 0 0;border:1px solid var(--line);border-bottom:0"><i></i><i></i><i></i></div>
+  <div class="screen" id="screen" style="border-radius:0"></div>
+ </div>
+ <div class="dots" id="dots" role="group" aria-label="Choose showcase dashboard"></div>
+ <p class="cap" id="cap"></p>
+</section>
 
 <style>
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 40px}
-.sk h3{font-size:22px;margin-bottom:10px}
-.sk ul{margin:0;padding:0;list-style:none}
-.sk li{padding:8px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
-.sk li em{font-style:normal;color:var(--mut);font-size:14px}
+.stats{border-block:1px solid var(--line);margin-top:clamp(56px,7vw,90px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.stats div{padding:34px 20px;text-align:center;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-family:Spectral,serif;font-weight:400;font-size:clamp(36px,4.5vw,54px);line-height:1}
+.stats span{font-size:14px;color:var(--mut)}
+@media(max-width:700px){.stats .wrap{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div{border-top:1px solid var(--line)}.stats div:nth-child(-n+2){border-top:0}}
 </style>
-<section class="band" id="skills"><div class="wrap">
- <h2>Skills</h2>
- <p class="lead">The tools I use daily, and how well I know them.</p>
- <div class="sk" id="skgrid"></div>
+<section class="stats"><div class="wrap">
+ <div><b>5+</b><span>years in analytics</span></div>
+ <div><b>8</b><span>public dashboards</span></div>
+ <div><b>10K+</b><span>orders tracked a month</span></div>
+ <div><b>40%</b><span>faster reporting</span></div>
 </div></section>
 
 <style>
-#experience{background:var(--pan)}
-.tl{border-left:3px solid var(--blue);margin-left:6px;padding-left:28px;display:grid;gap:28px;max-width:820px}
-.tl div{position:relative}
-.tl div::before{content:"";position:absolute;left:-36px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
-.tl h3{font-size:22px}
-.tl .when{color:var(--blue);font-weight:600;font-size:14px}
-.tl p{margin:6px 0 0;color:var(--mut)}
+.svc{display:grid;gap:clamp(48px,6vw,90px);margin-top:clamp(40px,5vw,70px)}
+.svc article{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.svc article:nth-child(even) .pic{order:2}
+.pic{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--soft);aspect-ratio:16/10}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:top}
+.svc h3{font-size:clamp(28px,3.4vw,40px)}
+.svc p{color:var(--mut);margin:14px 0 18px;max-width:46ch}
+.svc ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.svc li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+@media(max-width:760px){.svc article{grid-template-columns:1fr}.svc article:nth-child(even) .pic{order:0}}
 </style>
-<section class="band" id="experience"><div class="wrap">
- <h2>Experience</h2>
- <p class="lead">E-commerce, inventory and MIS reporting across product and services companies.</p>
- <div class="tl" id="tl"></div>
+<section class="band" id="services"><div class="wrap">
+ <p class="kick">Services</p>
+ <h2>What I can build for your team</h2>
+ <div class="svc">
+  <article><div class="pic"><img src="images/ecommerce-sales.jpg" alt="E-commerce sales dashboard in Power BI" loading="lazy"></div>
+   <div><h3>Power BI dashboards</h3><p>Interactive reports with clean data models and DAX measures, so leaders see sales, stock and performance in one place instead of ten spreadsheets.</p><ul><li>KPI cards, trends and drill-downs</li><li>Slicers, bookmarks and page navigation</li><li>Power Query data cleaning</li></ul></div></article>
+  <article><div class="pic"><img src="images/north-wind-traders.jpg" alt="North Wind Traders sales dashboard in Excel" loading="lazy"></div>
+   <div><h3>Automated MIS reporting</h3><p>Daily and monthly reports that build themselves with Excel and Python, cutting manual work and copy-paste errors.</p><ul><li>Python scripts that merge exports</li><li>Advanced Excel and pivot dashboards</li><li>About 40% faster reporting in my work</li></ul></div></article>
+  <article><div class="pic"><img src="images/sales-dashboard.jpg" alt="Smartphone sales dashboard in Power BI" loading="lazy"></div>
+   <div><h3>E-commerce and inventory analytics</h3><p>Sales, returns and stock tracking across Amazon, Flipkart and Meesho, with stock aging and FIFO to spot slow stock early.</p><ul><li>Marketplace and channel reporting</li><li>Stock aging and FIFO tracking</li><li>Uniware, Odoo ERP and Magento data</li></ul></div></article>
+ </div>
 </div></section>
 
 <style>
-#contact{background:var(--blue);color:#fff}
-#contact h2{color:#fff}
-#contact p{color:rgba(255,255,255,.85);max-width:56ch}
-#contact .btn{background:#fff;color:var(--blue);border-color:#fff}
-#contact .btn.alt{background:transparent;color:#fff}
-footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mut);text-align:center}
+#work{background:var(--soft)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.filt{display:flex;gap:8px;flex-wrap:wrap}
+.filt button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:clamp(20px,2.5vw,32px);margin-top:40px;padding:0;list-style:none}
+.gal button{all:unset;cursor:zoom-in;display:block;width:100%}
+.gal .im{border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:var(--bg);border:1px solid var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s ease}
+.gal button:hover img{transform:scale(1.04)}
+.gal button:focus-visible .im{outline:2px solid var(--acc);outline-offset:3px}
+.gal h3{font-size:24px;margin:16px 0 4px}
+.gal .m{font-size:14px;color:var(--mut)}
+.gal p{font-size:15px;color:var(--mut);margin:8px 0 0}
+</style>
+<section class="band" id="work"><div class="wrap">
+ <div class="head"><div><p class="kick">Selected work</p><h2>Dashboards I have built</h2><p class="lead">Built for public data challenges by Onyx Data and Maven Analytics. Click any dashboard to view it full screen.</p></div>
+ <div class="filt" id="filt"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="Power BI">Power BI</button><button aria-pressed="false" data-f="Excel">Excel</button></div></div>
+ <ul class="gal" id="gal"></ul>
+</div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,100px)}
+.ab p.big{font-family:Spectral,serif;font-size:clamp(22px,2.4vw,30px);line-height:1.4;margin:0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tools span{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+.ab dl{margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.ab dl div{padding:18px 0;border-bottom:1px solid var(--line)}
+.ab dt{font-family:Spectral,serif;font-size:24px}
+.ab dd{margin:2px 0 0;color:var(--mut);font-size:15px}
+@media(max-width:760px){.ab{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap">
+ <p class="kick">About</p>
+ <div class="ab">
+  <div><h2 style="margin-bottom:28px">Chandrakant Jadhav</h2>
+   <p class="big">A Mumbai-based data analyst with 5+ years in e-commerce, inventory and MIS reporting. I like turning raw marketplace exports into reports that people open every morning.</p>
+   <div class="tools"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Advanced Excel</span><span>Python</span><span>SQL (learning)</span><span>Uniware</span><span>Odoo ERP</span><span>Magento</span><span>Claude AI</span></div>
+  </div>
+  <dl id="jobs"></dl>
+ </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,60px);padding:0;list-style:none;border-top:1px solid var(--line)}
+.steps li{padding:28px 24px 0 0}
+.steps b{font-family:Spectral,serif;font-weight:400;font-size:20px;color:var(--acc)}
+.steps h3{font-size:28px;margin:10px 0 8px}
+.steps p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr;row-gap:12px}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <p class="kick">How I work</p>
+ <h2>From raw data to a report people trust</h2>
+ <ol class="steps" id="steps"></ol>
+</div></section>
+
+<style>
+#contact{background:#111216;color:#f2f2f5;text-align:center}
+#contact .kick,#contact .lead{color:#a7a9b4}
+#contact h2{font-size:clamp(40px,6vw,76px);max-width:16ch;margin:0 auto}
+#contact .lead{margin:22px auto 0}
+#contact .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+#contact .btn{border-color:#f2f2f5;color:#f2f2f5}
+#contact .btn.fill,#contact .btn:hover{background:#f2f2f5;color:#111216}
+#contact .cinfo{margin:26px 0 0;font-size:16px;color:#c9cbd4}#contact .cinfo a{color:#f2f2f5;text-decoration:none;border-bottom:1px solid #555}
+footer{background:#111216;color:#8a8d99;border-top:1px solid #262833;padding:24px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#c9cbd4}
 </style>
 <section class="band" id="contact"><div class="wrap">
- <h2>Let's work together</h2>
- <p>I'm open to Data Analyst, MIS and Power BI roles in Mumbai and Dubai. The quickest way to reach me is LinkedIn. You can also see my work on GitHub.</p>
- <div class="cta"><a class="btn" href="https://www.linkedin.com/in/chandrakant-jadhav-660139205/">LinkedIn profile</a><a class="btn alt" href="https://github.com/ckjadhav">GitHub</a></div>
+ <p class="kick">Contact</p>
+ <h2>Have data that needs a dashboard?</h2>
+ <p class="lead">Open to Data Analyst, MIS and Power BI roles in Mumbai and Dubai, and to freelance dashboard projects.</p>
+ <div class="cta"><a class="btn fill" href="mailto:ckjaadhv@gmail.com">Email me</a><a class="btn" href="tel:+919664092123">Call +91 96640 92123</a><a class="btn" href="https://www.linkedin.com/in/chandrakant-jadhav-660139205/">LinkedIn</a><a class="btn" href="https://github.com/ckjadhav">GitHub</a></div>
+ <p class="cinfo"><a href="mailto:ckjaadhv@gmail.com">ckjaadhv@gmail.com</a> · <a href="tel:+919664092123">+91 96640 92123</a></p>
 </div></section>
-<footer>© 2026 Chandrakant Jadhav · Thane, Mumbai</footer>
+<footer><div class="wrap"><span>© 2026 Chandrakant Jadhav · Thane, Mumbai · <a href="mailto:ckjaadhv@gmail.com">ckjaadhv@gmail.com</a></span><span><a href="#work">Work</a> · <a href="#services">Services</a> · <a href="#about">About</a></span></div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;color:#fff}
+dialog::backdrop{background:rgba(8,9,12,.94)}
+dialog .in{height:100%;display:grid;grid-template-rows:auto 1fr auto;padding:12px max(3vw,12px)}
+dialog .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+dialog .top span{font-family:Spectral,serif;font-size:20px}
+dialog .ctr{display:grid;place-items:center;overflow:hidden;padding:10px 0}
+dialog img{max-height:100%;max-width:100%;object-fit:contain;border-radius:6px}
+dialog .nav{display:flex;justify-content:center;gap:12px}
+dialog button{min-width:48px;min-height:48px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:18px;cursor:pointer;padding:0 18px}
+dialog button:hover{background:#fff;color:#111}
+</style>
+<dialog id="lb" aria-label="Dashboard viewer"><div class="in">
+ <div class="top"><span id="lbt"></span><button id="lbx" aria-label="Close">✕</button></div>
+ <div class="ctr"><img id="lbi" alt=""></div>
+ <div class="nav"><button id="lbp" aria-label="Previous dashboard">←</button><button id="lbn" aria-label="Next dashboard">→</button></div>
+</div></dialog>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const projects=[
- {img:'images/ai-adoption.jpg',t:'Global AI adoption and jobs',w:'Onyx Data Challenge · Jul 2026',d:'How AI adoption changed jobs from 2021 to 2024: 296K jobs created against 587K displaced, quarterly adoption rate and net job loss, with Home, Skill, Industry and Country pages.',tags:['Power BI','DAX','Page navigation']},
- {img:'images/ecommerce-sales.jpg',t:'E-commerce sales analysis',w:'Onyx Data Challenge · Nov 2025',d:'$31.8M sales and 289,274 units from Apr 2024 to Oct 2025: monthly sales, products and customers, top vendors and countries, and sales by payment method, resale model and age group.',tags:['Power BI','DAX','Bookmarks']},
- {img:'images/paralympics.jpg',t:'Paralympics 1960–2018',w:'Onyx Data Challenge · Sep 2024',d:'58 years of medals across 116 countries and 10,315 athletes, by sport, country, event and season, with a world map, flag table and year slider.',tags:['Power BI','Maps','Slicers']},
- {img:'images/sales-dashboard.jpg',t:'Smartphone sales dashboard',w:'Onyx Data Challenge · May 2024',d:'$14.53M revenue from 18,548 units across Apple, Samsung, OnePlus, Google and Xiaomi, by month, week, country, age group, gender and storage size.',tags:['Power BI','DAX','Field parameters']},
- {img:'images/north-wind-traders.jpg',t:'North Wind Traders sales',w:'Maven Analytics Data Challenge · Jun 2023',d:'$1.35M revenue from 77 products in 21 countries: top category, product, customer and employee, with country, shipper and employee selectors.',tags:['Excel','Pivot charts','Dynamic tables']},
- {img:'images/data-science-jobs.jpg',t:'Data science jobs and salaries',w:'Onyx Data Challenge · Sep 2022',d:'607 jobs in 49 countries with an average salary of $112.3K, by year, job title, company size, job type and country, with a country search.',tags:['Excel','Slicers','Dashboard design']},
- {img:'images/pokemon-generations.jpg',t:'Pokémon top 7 generations',w:'Onyx Data Challenge · Jul 2022',d:'801 Pokémon across 7 generations: top 10 by speed, attack, defence, weight and height, plus type, capture rate and legendary splits.',tags:['Excel','Radial charts','Slicers']},
- {img:'images/global-wealth.jpg',t:'How global wealth changed since 2000',w:'Data storytelling visual',d:'One chart that shows the share of adults with less than $10K falling from 75% to 40% between 2000 and 2023, as more people moved into higher wealth bands.',tags:['Data storytelling','Visual design']}
+ {img:'images/ai-adoption.jpg',t:'Global AI adoption and jobs',w:'Onyx Data Challenge · Jul 2026',tool:'Power BI',d:'296K jobs created against 587K displaced from 2021 to 2024, with quarterly adoption and net job loss.'},
+ {img:'images/ecommerce-sales.jpg',t:'E-commerce sales analysis',w:'Onyx Data Challenge · Nov 2025',tool:'Power BI',d:'$31.8M sales and 289,274 units, with top vendors, countries, payment methods and age groups.'},
+ {img:'images/paralympics.jpg',t:'Paralympics 1960–2018',w:'Onyx Data Challenge · Sep 2024',tool:'Power BI',d:'Medals across 116 countries and 10,315 athletes, by sport, event and season, with a world map.'},
+ {img:'images/sales-dashboard.jpg',t:'Smartphone sales dashboard',w:'Onyx Data Challenge · May 2024',tool:'Power BI',d:'$14.53M revenue from 18,548 units across five brands, by month, country, age and storage size.'},
+ {img:'images/north-wind-traders.jpg',t:'North Wind Traders sales',w:'Maven Analytics Data Challenge · Jun 2023',tool:'Excel',d:'$1.35M revenue from 77 products in 21 countries, with country, shipper and employee selectors.'},
+ {img:'images/data-science-jobs.jpg',t:'Data science jobs and salaries',w:'Onyx Data Challenge · Sep 2022',tool:'Excel',d:'607 jobs in 49 countries with a $112.3K average salary, by year, title, company size and country.'},
+ {img:'images/pokemon-generations.jpg',t:'Pokémon top 7 generations',w:'Onyx Data Challenge · Jul 2022',tool:'Excel',d:'801 Pokémon across 7 generations, with top 10 rankings and type, capture rate and legendary splits.'},
+ {img:'images/global-wealth.jpg',t:'How global wealth changed since 2000',w:'Data storytelling visual',tool:'Design',d:'Adults with less than $10K fell from 75% to 40% between 2000 and 2023.'}
 ];
-document.getElementById('pgrid').innerHTML=projects.map(p=>`<article class="proj"><div class="shot" data-src="${esc(p.img)}" data-alt="${esc(p.t)}"><img src="${esc(p.img)}" alt="${esc(p.t)}" loading="lazy" onerror="this.remove()"><div class="ph">Loading image</div></div><div class="body"><p class="w">${esc(p.w)}</p><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></article>`).join('');
-document.querySelectorAll('.shot img').forEach(i=>i.addEventListener('load',()=>i.nextElementSibling?.remove()));
+const show=[1,0,3,2];
+const scr=document.getElementById('screen'),dots=document.getElementById('dots'),cap=document.getElementById('cap');
+scr.innerHTML=show.map((i,k)=>`<img src="${esc(projects[i].img)}" alt="${esc(projects[i].t)}" class="${k?'':'on'}">`).join('');
+dots.innerHTML=show.map((i,k)=>`<button aria-label="${esc(projects[i].t)}" aria-current="${k===0}"></button>`).join('');
+let cur=0,timer;
+const go=k=>{cur=k;[...scr.children].forEach((e,j)=>e.classList.toggle('on',j===k));[...dots.children].forEach((e,j)=>e.setAttribute('aria-current',j===k));cap.textContent=projects[show[k]].t+' · '+projects[show[k]].w};
+go(0);
+const auto=()=>{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)timer=setInterval(()=>go((cur+1)%show.length),5000)};
+dots.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;go([...dots.children].indexOf(b));auto()});
+auto();
 
-const skills=[
- ['Reporting & BI',[['Power BI','Advanced'],['DAX','Advanced'],['Power Query','Advanced'],['MIS reporting','Advanced']]],
- ['Data & automation',[['Advanced Excel','Advanced'],['Python automation','Working'],['SQL','Basic, learning'],['AI tools (Claude)','Daily use']]],
- ['Platforms',[['Amazon, Flipkart, Meesho','Advanced'],['Uniware','Advanced'],['Odoo ERP','Working'],['Magento','Working']]]
-];
-document.getElementById('skgrid').innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(([a,b])=>`<li>${a}<em>${b}</em></li>`).join('')}</ul></div>`).join('');
+const gal=document.getElementById('gal');let list=projects.map((p,i)=>i);
+const draw=f=>{list=projects.map((p,i)=>i).filter(i=>f==='all'||projects[i].tool===f);gal.innerHTML=list.map(i=>{const p=projects[i];return `<li><button data-i="${i}"><div class="im"><img src="${esc(p.img)}" alt="${esc(p.t)}" loading="lazy"></div><h3>${esc(p.t)}</h3><div class="m">${esc(p.w)} · ${esc(p.tool)}</div><p>${esc(p.d)}</p></button></li>`}).join('')};
+draw('all');
+document.getElementById('filt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...b.parentNode.children].forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.f)});
 
-const jobs=[
- ['Jan 2026 – present','Web Admin & MIS Executive','Cubix Digital Solutions','Website administration, MIS reports and Power BI dashboards.'],
- ['Earlier','Data Analyst','Colour Papers','Sales and inventory analytics for e-commerce channels, stock aging and FIFO reporting.'],
- ['Earlier','Analytics and MIS roles','Primarc Pecan · Purple Tutor · Aggregate Capital','Reporting, data management and Excel-based MIS.'],
- ['2017','B.Com','University of Mumbai','']
-];
-document.getElementById('tl').innerHTML=jobs.map(([w,r,c,d])=>`<div><span class="when">${w}</span><h3>${r}</h3><p><b>${c}</b>${d?' · '+d:''}</p></div>`).join('');
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt');let pos=0;
+const open=k=>{pos=k;const p=projects[list[k]];lbi.src=p.img;lbi.alt=p.t;lbt.textContent=p.t;if(!lb.open)lb.showModal()};
+gal.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(b)open(list.indexOf(+b.dataset.i))});
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+document.getElementById('lbp').addEventListener('click',()=>open((pos-1+list.length)%list.length));
+document.getElementById('lbn').addEventListener('click',()=>open((pos+1)%list.length));
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')open((pos-1+list.length)%list.length);if(e.key==='ArrowRight')open((pos+1)%list.length)});
 
-const z=document.getElementById('zoom'),zi=document.getElementById('zimg');
-document.getElementById('pgrid').addEventListener('click',e=>{const s=e.target.closest('.shot');if(!s||!s.querySelector('img'))return;zi.src=s.dataset.src;zi.alt=s.dataset.alt;z.showModal()});
-document.getElementById('zclose').addEventListener('click',()=>z.close());
-z.addEventListener('click',e=>{if(e.target===z)z.close()});
+const jobs=[['Jan 2026 – present','Web Admin & MIS Executive, Cubix Digital Solutions'],['Data Analyst','Colour Papers'],['Analytics and MIS roles','Primarc Pecan, Purple Tutor, Aggregate Capital'],['B.Com, 2017','University of Mumbai']];
+document.getElementById('jobs').innerHTML=jobs.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+
+const steps=[['Understand','What decision does the report need to support, and who reads it?'],['Clean','Pull data from exports and systems, then clean and model it in Power Query.'],['Build','Design the dashboard with the right KPIs, visuals and DAX measures.'],['Hand over','Deliver, train the team, and automate the refresh where possible.']];
+document.getElementById('steps').innerHTML=steps.map(([h,p],i)=>`<li><b>Step ${i+1}</b><h3>${h}</h3><p>${p}</p></li>`).join('');
 }
 </script>
 </body>
