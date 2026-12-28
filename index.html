@@ -340,17 +340,17 @@ dialog button:hover{background:var(--yellow);color:var(--navy);border-color:var(
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const P=[
- {img:'images/ecommerce-sales.jpg',t:'E-commerce sales analysis',s:'Onyx Data Challenge, Nov 2025',tool:'Power BI',d:'$31.8M sales and 289,274 units, with top vendors, countries, payment methods and age groups.'},
- {img:'images/ai-adoption.jpg',t:'Global AI adoption and jobs',s:'Onyx Data Challenge, Jul 2026',tool:'Power BI',d:'296K jobs created against 587K displaced from 2021 to 2024, with quarterly adoption and net job loss.'},
- {img:'images/Financial.jpeg',t:'Fitness club analytics',s:'Onyx Data Challenge, Aug 2025',tool:'Power BI',d:'$68,874 revenue from 1,998 members, with 31.28% churn and 68.72% retention, across 3 pages: overview, retention and churn, and location.'},
- {img:'images/sales-dashboard.jpg',t:'Smartphone sales',s:'Onyx Data Challenge, May 2024',tool:'Power BI',d:'$14.53M revenue from 18,548 units across five brands, by month, country, age and storage size.'},
- {img:'images/paralympics.jpg',t:'Paralympics 1960 to 2018',s:'Onyx Data Challenge, Sep 2024',tool:'Power BI',d:'Medals across 116 countries and 10,315 athletes, by sport, event and season, with a world map.'},
- {img:'images/Spotify.jpeg',t:'Spotify listening history',s:'Personal project',tool:'Power BI',d:'13.7K tracks, 4.1K artists and 7.9K albums from 2013 to 2024, with top tracks, play heatmap, platforms and start and end reasons.'},
- {img:'images/Apple.jpeg',t:'Apple 2030: the road to carbon neutral',s:'Data story',tool:'Excel',d:'Emissions down 17.7M tCO2e (46.6%) from 2015 to 2022, with a 2030 net zero forecast and the iPhone carbon footprint.'},
- {img:'images/north-wind-traders.jpg',t:'North Wind Traders sales',s:'Maven Analytics Data Challenge, Jun 2023',tool:'Excel',d:'$1.35M revenue from 77 products in 21 countries, with country, shipper and employee selectors.'},
- {img:'images/data-science-jobs.jpg',t:'Data science jobs and salaries',s:'Onyx Data Challenge, Sep 2022 (third runner-up)',tool:'Excel',d:'607 jobs in 49 countries with a $112.3K average salary, by year, title, company size and country.'},
- {img:'images/pokemon-generations.jpg',t:'Pokémon top 7 generations',s:'Onyx Data Challenge, Jul 2022',tool:'Excel',d:'801 Pokémon across 7 generations, with top 10 rankings and type, capture rate and legendary splits.'},
- {img:'images/global-wealth.jpg',t:'How global wealth changed since 2000',s:'Data story',tool:'Design',d:'Adults with less than $10K fell from 75% to 40% between 2000 and 2023.'}
+ {img:'images/ecommerce-sales.jpg?v=2',t:'E-commerce sales analysis',s:'Onyx Data Challenge, Nov 2025',tool:'Power BI',d:'$31.8M sales and 289,274 units, with top vendors, countries, payment methods and age groups.'},
+ {img:'images/ai-adoption.jpg?v=2',t:'Global AI adoption and jobs',s:'Onyx Data Challenge, Jul 2026',tool:'Power BI',d:'296K jobs created against 587K displaced from 2021 to 2024, with quarterly adoption and net job loss.'},
+ {img:'images/Financial.jpeg?v=2',t:'Fitness club analytics',s:'Onyx Data Challenge, Aug 2025',tool:'Power BI',d:'$68,874 revenue from 1,998 members, with 31.28% churn and 68.72% retention, across 3 pages: overview, retention and churn, and location.'},
+ {img:'images/sales-dashboard.jpg?v=2',t:'Smartphone sales',s:'Onyx Data Challenge, May 2024',tool:'Power BI',d:'$14.53M revenue from 18,548 units across five brands, by month, country, age and storage size.'},
+ {img:'images/paralympics.jpg?v=2',t:'Paralympics 1960 to 2018',s:'Onyx Data Challenge, Sep 2024',tool:'Power BI',d:'Medals across 116 countries and 10,315 athletes, by sport, event and season, with a world map.'},
+ {img:'images/Spotify.jpeg?v=2',t:'Spotify listening history',s:'Personal project',tool:'Power BI',d:'13.7K tracks, 4.1K artists and 7.9K albums from 2013 to 2024, with top tracks, play heatmap, platforms and start and end reasons.'},
+ {img:'images/Apple.jpeg?v=2',t:'Apple 2030: the road to carbon neutral',s:'Data story',tool:'Excel',d:'Emissions down 17.7M tCO2e (46.6%) from 2015 to 2022, with a 2030 net zero forecast and the iPhone carbon footprint.'},
+ {img:'images/north-wind-traders.jpg?v=2',t:'North Wind Traders sales',s:'Maven Analytics Data Challenge, Jun 2023',tool:'Excel',d:'$1.35M revenue from 77 products in 21 countries, with country, shipper and employee selectors.'},
+ {img:'images/data-science-jobs.jpg?v=2',t:'Data science jobs and salaries',s:'Onyx Data Challenge, Sep 2022 (third runner-up)',tool:'Excel',d:'607 jobs in 49 countries with a $112.3K average salary, by year, title, company size and country.'},
+ {img:'images/pokemon-generations.jpg?v=2',t:'Pokémon top 7 generations',s:'Onyx Data Challenge, Jul 2022',tool:'Excel',d:'801 Pokémon across 7 generations, with top 10 rankings and type, capture rate and legendary splits.'},
+ {img:'images/global-wealth.jpg?v=2',t:'How global wealth changed since 2000',s:'Data story',tool:'Design',d:'Adults with less than $10K fell from 75% to 40% between 2000 and 2023.'}
 ];
 const $=id=>document.getElementById(id);
 
@@ -378,7 +378,7 @@ $('bars').addEventListener('click',e=>{const b=e.target.closest('button');if(b)f
 fillDD();feat(0);
 
 /* gallery: tool chips + show more */
-const PAGE=9;let gt='All',shown=PAGE;
+const PAGE=12;let gt='All',shown=PAGE;
 $('chips').innerHTML=['All',...tools].map(t=>`<button data-t="${esc(t)}" aria-pressed="${t==='All'}">${esc(t)}</button>`).join('');
 const drawGal=()=>{const L=P.map((p,i)=>i).filter(i=>gt==='All'||P[i].tool===gt),vis=L.slice(0,shown);
  $('gal').innerHTML=vis.map(i=>{const p=P[i];return `<li><button data-i="${i}" aria-label="Open ${esc(p.t)} full screen"><div class="im"><img src="${esc(p.img)}" alt="" loading="lazy"></div><div class="tx"><div class="row"><h3>${esc(p.t)}</h3><span class="tag">${esc(p.tool)}</span></div><span class="src">${esc(p.s)}</span><p>${esc(p.d)}</p></div></button></li>`}).join('');
